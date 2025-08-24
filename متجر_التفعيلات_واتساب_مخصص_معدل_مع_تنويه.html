@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر التفعيلات</title>
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0d0d0d;
+      color: #fff;
+    }
+    header {
+      background: #000;
+      padding: 15px;
+      text-align: center;
+      font-size: 20px;
+      color: #ff3333;
+      text-shadow: 0 0 10px #ff3333;
+    }
+    .container {
+      padding: 20px;
+      display: grid;
+      gap: 20px;
+    }
+    .card {
+      background: #111;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      border: 2px solid #ff1a1a;
+      box-shadow: 0 0 20px #ff1a1a;
+    }
+    .card h3 {
+      color: #ff4d4d;
+      text-shadow: 0 0 10px #ff0000;
+    }
+    .price {
+      font-size: 18px;
+      margin: 10px 0;
+      color: #fff;
+    }
+    .note {
+      color: #ffff66;
+      font-size: 14px;
+      text-shadow: 0 0 10px #ffff66;
+      margin-top: 5px;
+    }
+    .whatsapp-btn {
+      display: block;
+      margin: 15px auto;
+      padding: 15px;
+      border-radius: 50px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      width: 90%;
+      font-size: 18px;
+      background: #222;
+      border: 2px solid transparent;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+    .whatsapp-btn::before {
+      content: "";
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      right: -2px;
+      bottom: -2px;
+      border-radius: 50px;
+      background: conic-gradient(#ff1a1a, #fff, #ff1a1a);
+      z-index: -1;
+      animation: rotateRing 6s linear infinite;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      padding: 2px;
+    }
+    @keyframes rotateRing {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .reviews {
+      padding: 30px 20px;
+      background: #111;
+      margin-top: 30px;
+      border-radius: 10px;
+      border: 2px solid #ff3333;
+      box-shadow: 0 0 15px #ff3333;
+    }
+    .reviews h2 {
+      text-align: center;
+      color: #ff3333;
+      text-shadow: 0 0 10px #ff3333;
+      margin-bottom: 20px;
+    }
+    .review {
+      background: #1a1a1a;
+      border-radius: 10px;
+      padding: 15px;
+      margin: 10px 0;
+      border: 1px solid #ff1a1a;
+      box-shadow: 0 0 10px #ff1a1a55;
+    }
+    .review strong {
+      color: #ff6666;
+    }
+    .stars {
+      color: gold;
+      margin-top: 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #000;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  🔒 برايفت | آمن | مهاب
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>باقة 50,000 فلكس (نظام 260)</h3>
+    <div class="price">400 جنيه</div>
+    <div class="note">⚠️ السعر غير ثابت وقد يختلف حسب العرض.</div>
+    <div class="note">⏳ التفعيل قد يستغرق حتى 24 ساعة.</div>
+    <a href="https://wa.me/201069127566?text=السلام%20عليكم%20👋%0Aهل%20عرض%2050000%20فلكس%20(نظام%20260)%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201069127566)</a>
+    <a href="https://wa.me/201040264445?text=السلام%20عليكم%20👋%0Aهل%20عرض%2050000%20فلكس%20(نظام%20260)%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201040264445)</a>
+  </div>
+
+  <div class="card">
+    <h3>باقة 58,000 جيجا بي</h3>
+    <div class="price">330 جنيه</div>
+    <div class="note">⚠️ السعر غير ثابت.</div>
+    <div class="note">⏳ التفعيل قد يستغرق حتى 24 ساعة.</div>
+    <a href="https://wa.me/201069127566?text=السلام%20عليكم%20👋%0Aهل%20عرض%2058000%20جيجا%20بي%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201069127566)</a>
+    <a href="https://wa.me/201040264445?text=السلام%20عليكم%20👋%0Aهل%20عرض%2058000%20جيجا%20بي%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201040264445)</a>
+  </div>
+
+  <div class="card">
+    <h3>باقة 40,000 جيجا نت</h3>
+    <div class="price">280 جنيه</div>
+    <div class="note">⚠️ السعر غير ثابت.</div>
+    <div class="note">⏳ التفعيل قد يستغرق حتى 24 ساعة.</div>
+    <a href="https://wa.me/201069127566?text=السلام%20عليكم%20👋%0Aهل%20عرض%2040000%20جيجا%20نت%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201069127566)</a>
+    <a href="https://wa.me/201040264445?text=السلام%20عليكم%20👋%0Aهل%20عرض%2040000%20جيجا%20نت%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201040264445)</a>
+  </div>
+
+  <div class="card">
+    <h3>باقة 10,400 فلكس (محدودة)</h3>
+    <div class="price">160 جنيه كاش</div>
+    <div class="note">⚠️ السعر غير ثابت.</div>
+    <div class="note">⏳ التفعيل قد يستغرق حتى 24 ساعة.</div>
+    <a href="https://wa.me/201069127566?text=السلام%20عليكم%20👋%0Aهل%20عرض%2010400%20فلكس%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201069127566)</a>
+    <a href="https://wa.me/201040264445?text=السلام%20عليكم%20👋%0Aهل%20عرض%2010400%20فلكس%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201040264445)</a>
+  </div>
+
+  <div class="card">
+    <h3>باقة 5,200 فلكس</h3>
+    <div class="price">80 جنيه كاش</div>
+    <div class="note">⚠️ السعر غير ثابت.</div>
+    <div class="note">⏳ التفعيل قد يستغرق حتى 24 ساعة.</div>
+    <a href="https://wa.me/201069127566?text=السلام%20عليكم%20👋%0Aهل%20عرض%205200%20فلكس%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201069127566)</a>
+    <a href="https://wa.me/201040264445?text=السلام%20عليكم%20👋%0Aهل%20عرض%205200%20فلكس%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201040264445)</a>
+  </div>
+
+  <div class="card">
+    <h3>باقات 26,000 أو 19,500 أو 16,900 فلكس (نظام 260)</h3>
+    <div class="price">250 جنيه كاش</div>
+    <div class="note">⚠️ السعر غير ثابت.</div>
+    <div class="note">⏳ التفعيل قد يستغرق حتى 24 ساعة.</div>
+    <a href="https://wa.me/201069127566?text=السلام%20عليكم%20👋%0Aهل%20عرض%2026000%20او%2019500%20او%2016900%20فلكس%20(نظام%20260)%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201069127566)</a>
+    <a href="https://wa.me/201040264445?text=السلام%20عليكم%20👋%0Aهل%20عرض%2026000%20او%2019500%20او%2016900%20فلكس%20(نظام%20260)%20متاح%20الآن؟%0A⚠️%20السعر%20ممكن%20يتغير%20حسب%20العرض%20المتاح." class="whatsapp-btn">💬 تواصل واتساب (201040264445)</a>
+  </div>
+
+</div>
+
+<div class="reviews">
+  <h2>💬 آراء العملاء</h2>
+  <div class="review">
+    <strong>أحمد م.</strong>
+    <p>الخدمة ممتازة جداً والتفعيل تم بسرعة 👌</p>
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+  </div>
+  <div class="review">
+    <strong>سارة ك.</strong>
+    <p>مصداقية عالية وأنصح الجميع بالتجربة 🌟</p>
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+  </div>
+  <div class="review">
+    <strong>محمد ر.</strong>
+    <p>أرخص أسعار وأفضل تعامل 👏</p>
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+  </div>
+  <div class="review">
+    <strong>يوسف ع.</strong>
+    <p>تفعيل سريع ودعم ممتاز 💯</p>
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+  </div>
+</div>
+
+<footer>
+  © 2025 متجر التفعيلات - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
